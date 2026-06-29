@@ -1,0 +1,4 @@
+resistor
+usb
+PCB
+chip
